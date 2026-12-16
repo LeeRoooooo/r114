@@ -5,7 +5,14 @@
     <link>https://r114.com/trends/issues</link>
     <description>부동산R114(r114.com) 트렌드 이슈 및 스토리 통합 RSS 피드</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 16 Dec 2026 10:57:15 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:18:50 +0900</lastBuildDate>
+    <item>
+      <title>[이슈] "종부세 아끼려다 증여세 낼 수도" 부부 공동명의 vs 단독명의, 2027년에는 뭐가 유리할까?</title>
+      <link>https://r114.com/trends/issues/4384a6fa-284b-8061-a261-fd19141ea9d6</link>
+      <guid isPermaLink="false">51c15bf7f3e0af9957d0897b</guid>
+      <category>이슈</category>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>[이슈] "1·29 공급대책부터 12·2 세제개편까지" 2026 부동산 정책 타임라인</title>
       <link>https://r114.com/trends/issues/4374a6fa-284b-806a-be16-c9e72d2024b2</link>
@@ -17,6 +24,13 @@
       <title>[이슈] "광주에 438만평 반도체 국가산단 들어선다" 기존 계획보다 75% 확대</title>
       <link>https://r114.com/trends/issues/4374a6fa-284b-8081-97f0-ffb7fa46897e</link>
       <guid isPermaLink="false">c6019411019d60c8551f6ca8</guid>
+      <category>이슈</category>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>[이슈] "소형 아파트 많이 지으면 녹지 줄여도 된다?"…재건축·재개발 공원·녹지 기준 완화</title>
+      <link>https://r114.com/trends/issues/4384a6fa-284b-8085-8082-c2410cb3d4af</link>
+      <guid isPermaLink="false">43b3a8310264d94a07c8daac</guid>
       <category>이슈</category>
       <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
     </item>
@@ -63,18 +77,11 @@
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>[이슈] "덜 똘똘한 한 채·반세권·미야오까지" 2026 부동산 키워드 6</title>
-      <link>https://r114.com/trends/issues/4374a6fa-284b-800d-8143-e1ac36b24537</link>
-      <guid isPermaLink="false">077a5c7052be8dc26ffe1f0d</guid>
-      <category>이슈</category>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[이슈] "서울 집이 코스피 이겼다"…부동산 12.2% vs 주식 7.4%</title>
-      <link>https://r114.com/trends/issues/4364a6fa-284b-8076-9325-c4e8d383b01d</link>
-      <guid isPermaLink="false">337eef2b0a478424efcf5bf7</guid>
-      <category>이슈</category>
-      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <title>[스토리] 2,900억 주고도 호텔 하나 짓지 못한 땅</title>
+      <link>https://r114.com/trends/stories/4374a6fa-284b-80fe-b9fd-d1ab870c6728</link>
+      <guid isPermaLink="false">b29ac5fe392768f1888bf5ab</guid>
+      <category>스토리</category>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>[스토리] 나라 망한다던 도로의 대반전</title>
@@ -131,13 +138,6 @@
       <guid isPermaLink="false">4fa5197b2383c58f681c1cef</guid>
       <category>스토리</category>
       <pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[스토리] 아파트 한 채를 4명에게 판 81억 분양사기</title>
-      <link>https://r114.com/trends/stories/4294a6fa-284b-808d-b548-e8c801cb1f91</link>
-      <guid isPermaLink="false">f4d0c6f83227a83b85ff3b14</guid>
-      <category>스토리</category>
-      <pubDate>Tue, 01 Dec 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
