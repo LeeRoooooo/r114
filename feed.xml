@@ -5,7 +5,7 @@
     <link>https://r114.com/trends/issues</link>
     <description>부동산R114(r114.com) 트렌드 이슈 및 스토리 통합 RSS 피드</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 21 Dec 2026 13:11:16 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:22:42 +0900</lastBuildDate>
     <item>
       <title>[이슈] "서울 전역·경기 12곳 토허제 6개월 더" 2027년 6월까지 연장</title>
       <link>https://r114.com/trends/issues/43c4a6fa-284b-80ae-9257-e11b2f4f41ea</link>
@@ -31,6 +31,13 @@
       <title>[이슈] 30년 전에는 대장아파트였는데 지금은? 서울 대장아파트의 세대교체</title>
       <link>https://r114.com/trends/issues/43d4a6fa-284b-80d4-ae42-dcdebc279069</link>
       <guid isPermaLink="false">3b5622c0c093e21d8060ad2c</guid>
+      <category>이슈</category>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>[이슈] 아파트 1만가구가 한꺼번에 입주하면 주변 전셋값은 어떻게 될까?</title>
+      <link>https://r114.com/trends/issues/43d4a6fa-284b-80f9-9320-fb1b008a08db</link>
+      <guid isPermaLink="false">c4226f988f7d9c6aa547b74a</guid>
       <category>이슈</category>
       <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
     </item>
@@ -70,13 +77,6 @@
       <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>[이슈] "맞벌이 신혼부부 연소득 1억원 육박"…신혼부부 전용 정책대출은 그림의 떡?</title>
-      <link>https://r114.com/trends/issues/4384a6fa-284b-808f-a1ae-f3c670de3b14</link>
-      <guid isPermaLink="false">136d8523af117ac97b13b4b2</guid>
-      <category>이슈</category>
-      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
       <title>[스토리] 서울 한강변의 아름다운 언덕은 사실 처형장이었다</title>
       <link>https://r114.com/trends/stories/4384a6fa-284b-809f-8ff7-c18642b0c1c8</link>
       <guid isPermaLink="false">4bf0d08a9945f387fbc96073</guid>
@@ -91,16 +91,16 @@
       <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>[스토리] 나라 망한다던 도로의 대반전</title>
-      <link>https://r114.com/trends/stories/4374a6fa-284b-8012-9f2e-f474d4c5cdd4</link>
-      <guid isPermaLink="false">26ebd47187816cbd5ce30fcf</guid>
+      <title>[스토리] 4조원을 포기하고 만든 숲</title>
+      <link>https://r114.com/trends/stories/4374a6fa-284b-806e-92a6-f5cb4c38484f</link>
+      <guid isPermaLink="false">05c83ac127a5db0e827f983a</guid>
       <category>스토리</category>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>[스토리] 4조원을 포기하고 만든 숲</title>
-      <link>https://r114.com/trends/stories/4374a6fa-284b-806e-92a6-f5cb4c38484f</link>
-      <guid isPermaLink="false">05c83ac127a5db0e827f983a</guid>
+      <title>[스토리] 나라 망한다던 도로의 대반전</title>
+      <link>https://r114.com/trends/stories/4374a6fa-284b-8012-9f2e-f474d4c5cdd4</link>
+      <guid isPermaLink="false">26ebd47187816cbd5ce30fcf</guid>
       <category>스토리</category>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
     </item>
